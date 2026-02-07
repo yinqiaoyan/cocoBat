@@ -1,0 +1,17 @@
+Package: cocoBat
+Type: Package
+Title: Correcting covariance batch effects in spatial transcriptomics using empirical Bayes
+Version: 1.0
+Authors@R: c(
+    person("Yinqiao", "Yan", email = "yinqiaoyan@bjut.edu.cn", role = c("aut", "cre", "fnd")),
+    person("Xiangyu", "Luo", role = c("aut", "fnd"))
+  )
+Description: The R package used in the manuscript "Correcting sample dependence 
+    batch effects in spatial transcriptomics".
+License: GPL (>= 2)
+Encoding: UTF-8
+LazyData: true
+Depends: R (>= 4.1.0)
+Imports: Rcpp (>= 1.1.0), RcppArmadillo, RcppDist, MCMCpack, stats, truncnorm, roptim
+LinkingTo: Rcpp, RcppArmadillo, RcppDist, roptim
+RoxygenNote: 7.3.3
